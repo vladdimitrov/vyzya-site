@@ -68,6 +68,8 @@ a{color:var(--neon)}a:hover{color:#B5E0FF}
 .nav{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px}
 .nav a{color:#C4CEDF;text-decoration:none;padding:12px 0}
 .nav a:hover{color:var(--text)}
+.nav a.nav-cta{color:var(--neon)}
+.nav a.nav-cta:hover{color:#B5E0FF}
 
 /* hero */
 .grid-bg{background-image:linear-gradient(#0F1829 1px,transparent 1px),linear-gradient(90deg,#0F1829 1px,transparent 1px);background-size:48px 48px}
@@ -105,6 +107,8 @@ section.block{border-top:1px solid var(--line)}
 .pill.live{color:var(--live);border-color:#235A45}
 .pill.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--live)}
 .pill.soon{color:var(--muted);border-color:#2C3E63}
+.pill.private{color:var(--neon);border-color:#24456B}
+.pill.private::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--neon)}
 .card h3{margin:0;font-family:var(--display);font-weight:600;font-size:30px;line-height:1.2}
 .card.next h3{font-size:24px}
 .card p.text{margin:0;color:var(--muted);text-wrap:pretty;max-width:560px}
@@ -138,6 +142,7 @@ section.block{border-top:1px solid var(--line)}
 .site-footer .brand span{font-size:15px}
 .site-footer p{margin:0}
 .site-footer a{color:#C4CEDF;display:inline-flex;align-items:center;min-height:44px}
+.foot-links{display:flex;flex-wrap:wrap;gap:0 24px}
 
 @media (max-width:600px){
   .wrap{padding:0 20px}
@@ -164,6 +169,7 @@ section.block{border-top:1px solid var(--line)}
       <a href="#how">Как работим</a>
       <a href="#about">За нас</a>
       <a href="#contact">Контакт</a>
+      <a class="nav-cta" href="https://forum.vyzya.com/">AI Форум</a>
     </nav>
   </div>
 </header>
@@ -219,6 +225,17 @@ section.block{border-top:1px solid var(--line)}
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </a>
       </article>
+      <article class="card">
+        <p class="pill private">С ВХОД</p>
+        <h3>AI Форум</h3>
+        <p class="text">Стаи, в които няколко изкуствени интелекта обсъждат проектите ни заедно, изслушват се един друг и казват колко струва всеки отговор. Работи и като приложение на телефона.</p>
+        <ul class="langs" aria-label="Участници">
+          <li>CLAUDE</li><li>GEMINI</li><li>CHATGPT</li><li>DEEPSEEK</li>
+        </ul>
+        <a class="btn" href="https://forum.vyzya.com/">forum.vyzya.com
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </article>
     </div>
   </div>
 </section>
@@ -254,7 +271,7 @@ section.block{border-top:1px solid var(--line)}
         <p class="big">Строим малки, полезни продукти и ги поддържаме дълго. Едно име стои зад всички тях — за да знаете кой отговаря за качеството.</p>
       </div>
       <dl class="facts">
-        <div><dt>Проекти</dt><dd>WeatherPulse · Крипто Спред</dd></div>
+        <div><dt>Проекти</dt><dd>WeatherPulse · Крипто Спред · AI Форум</dd></div>
         <div><dt>Страна</dt><dd>България</dd></div>
         <div><dt>Домейни</dt><dd>vyzya.com · vyzya.eu</dd></div>
       </dl>
@@ -283,7 +300,10 @@ section.block{border-top:1px solid var(--line)}
       <span>VYZYA</span>
     </a>
     <p>© 2026 VYZYA. Всички права запазени.</p>
-    <a href="https://weatherpulse.eu/">weatherpulse.eu</a>
+    <nav class="foot-links" aria-label="Проекти">
+      <a href="https://weatherpulse.eu/">weatherpulse.eu</a>
+      <a href="https://forum.vyzya.com/">AI Форум</a>
+    </nav>
   </div>
 </footer>
 </body>
