@@ -25,4 +25,10 @@ DNS за `vyzya.com`:
 | A     | @   | 185.199.111.153           |
 | CNAME | www | vladdimitrov.github.io    |
 
+Поддомейни (при същия доставчик на DNS):
+
+| Тип   | Име   | Стойност                  | Сочи към |
+|-------|-------|---------------------------|----------|
+| CNAME | forum | cname.vercel-dns.com      | AI форумът (Vercel, repo `vyzya-forum`) |
+
 `vyzya.eu` — постоянно пренасочване (301) към `https://vyzya.com` при регистратора.
